@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Página de Luz Damaris</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      background-color: #f4f4f4;
+    }
+
+    header {
+      background-color: #000000;
+      padding: 15px 0;
+      text-align: center;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffcc00;
+    }
+
+    .container {
+      padding: 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    h1 {
+      font-size: 32px;
+      color: #333;
+      text-align: center;
+    }
+
+    h2 {
+      font-size: 24px;
+      font-weight: bold;
+      color: #444;
+      margin-top: 30px;
+    }
+
+    p {
+      font-size: 16px;
+      color: #555;
+      line-height: 1.5;
+    }
+
+    img {
+      display: block;
+      margin: 20px auto;
+      width: 300px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    #seccion-legado {
+      display: none;
+    }
+  </style>
+<script>
+  function mostrarSeccion(id) {
+    // Ocultar todo
+    document.getElementById("seccion-inicio").style.display = "none";
+    document.getElementById("seccion-legado").style.display = "none";
+    document.getElementById("seccion-galeria").style.display = "none";
+
+    // Mostrar la que pidieron
+    document.getElementById("seccion-" + id).style.display = "block";
+    window.scrollTo(0, 0);
+  }
+
+  window.onload = function () {
+    mostrarSeccion('inicio');
+  };
+</script>
+</head>
+<body>
+
+  <header>
+    <nav>
+      <a href="#" onclick="mostrarSeccion('inicio')">Inicio</a>
+      <a href="#" onclick="mostrarSeccion('legado')">Legado</a>
+      <a href="#" onclick="mostrarSeccion('galeria')">Galeria De Fotos</a>
+    </nav>
+  </header>
+
+  <div class="container">
+
+    <!-- INICIO -->
+    <div id="seccion-inicio">
+      <h1>Bienvenidos a la Página de Luz Damaris</h1>
+
+      <h2>¿Quién es?</h2>
+        <p>🔹Luz Damaris es una mujer nacida en el año 1974, criada en una familia religiosa, donde los valores como el respeto, la fe y la solidaridad fueron parte fundamental de su formación. Hoy en día es maestra con maestría, y no solo ha educado con conocimiento, sino también con el corazón.</p>
+    <p>Es conocida y querida por su enorme disposición para ayudar. Siempre está dispuesta a tenderle la mano a quien más lo necesita, incluso si eso implica sacrificarse. En cada actividad escolar, ella era la primera en anotarse para colaborar, no por obligación, sino por convicción. Tiene una filosofía de vida muy clara: prefiere ayudar antes de quedarse con la conciencia inquieta por no haberlo hecho. Esa es, sin duda, una de las razones por las que es tan valorada por quienes la rodean.</p>   
+<img src="mami.jpg.jpg" alt="Luz Damaris">
+                                                                                                                                                                                                                                                            
+
+      <h2>Infancia y Juventud</h2>
+      <p>🔹Luz Damaris creció en Apartadó, Colombia, en una familia numerosa y con profundas raíces religiosas. Es una de ocho hermanos, y desde muy joven vivió con su madre, Hermildad, una mujer que le enseñó el valor del esfuerzo, la disciplina y el amor por los demás.</p>
+    <p>Aunque no suele hablar mucho sobre su niñez, algo queda muy claro: fue una niña sobresaliente, independiente y autosuficiente. Desde pequeña supo cuidarse sola, tomar decisiones y destacarse por su responsabilidad. Ese carácter fuerte y decidido que hoy la define, empezó a formarse desde sus primeros años.</p>
+
+      <h2>¿Tenía alguna inspiración o persona que admirara en su juventud?</h2>
+      <p>🔹Sí, cuando era joven, admiraba mucho a Alfonso López, quien para ella representaba un ejemplo de esfuerzo y excelencia. Le parecía una persona sobresaliente, alguien que destacaba por su manera de pensar, de expresarse y por su compromiso con la educación y el bienestar de los demás. Aunque Luz Damaris siempre ha sido una mujer muy independiente, también ha sabido reconocer en otros ciertas cualidades que la inspiran a superarse, y sin duda, Alfonso López fue uno de esos referentes en su juventud.</p>
+
+      <h2>¿Cuál era su sueño cuando era joven? ¿Lo cumplió?</h2> 
+       <p>🔹Desde muy joven, soñaba con ser maestra y también con viajar por el mundo. Para ella, enseñar era algo más que una profesión; era una vocación, un llamado. Siempre soñó con tener un salón lleno de estudiantes, con poder compartirles no solo conocimientos, sino también valores y lecciones de vida. Ese sueño sí lo logró, y con creces.
+
+Sin embargo, la parte de viajar por el mundo aún está pendiente. La vida no siempre permite cumplir todos los sueños al mismo tiempo, y muchas veces ella ha antepuesto los deberes de mamá, de hija, de mujer responsable, antes que sus propios anhelos personales. Aun así, eso no la detiene; sigue soñando con conocer otros países algún día, porque para ella, mientras haya vida, los sueños siguen siendo posibles.</p>
+
+      <h2>¿Cómo fue su relación con sus padres?</h2>
+      <p>🔹Luz Damaris siempre ha sido muy sincera al hablar de su infancia. Aunque no fue la preferida ni de su mamá ni de su papá, eso nunca le impidió recibir amor ni crecer con principios fuertes. Ella misma lo dice con orgullo: "Fui criada con amor".
+
+Creció rodeada de muchos hermanos, lo que hizo que desde pequeña aprendiera a destacar por su propio esfuerzo. Su relación con sus padres fue respetuosa y muy marcada por los valores que le enseñaron. Quizás no fue la consentida, pero fue una hija ejemplar, firme, responsable y amorosa.</p>
+
+      <h2>¿Cómo fue su adolescencia?</h2>
+      <p>🔹Ella misma lo ha dicho: fue súper bien. Durante su adolescencia, Luz Damaris se caracterizó por ser una joven independiente, decidida y con metas claras. No era de meterse en problemas ni de andar sin rumbo. Todo lo contrario: mientras muchos adolescentes aún no sabían qué querían de la vida, ella ya tenía claro que quería ser profesional, que quería salir adelante, y que no iba a depender de nadie para lograrlo.
+
+Esa etapa fue clave en la formación de su carácter, de esa mujer fuerte que hoy vemos. Fue en la adolescencia donde se terminó de moldear esa fuerza interior que hoy la distingue.</p>
+
+      <h2>¿Cómo es como mamá?</h2>
+     <p>🔹Como mamá, Luz Damaris es una mujer extremadamente protectora, siempre pendiente de cada detalle, cada necesidad, cada emoción. A veces puede parecer algo “cansona”, en el sentido de que le gusta tener la razón y defender su punto de vista hasta el final. Pero eso solo demuestra lo mucho que se interesa y se preocupa por el bienestar de su hijo.
+
+Ella no solo es mamá, es guía, es apoyo, es amiga, es psicóloga, es todo. Está en todo momento, en los días buenos y también en los difíciles. Es de esas madres que, aunque esté cansada, estresada o con sus propios problemas, igual encuentra la manera de dar una palabra de aliento. Ser mamá no ha sido una tarea fácil, pero lo ha hecho con amor y entrega total.</p>
+
+
+      <h2>¿Qué tipo de mamá ha sido contigo?</h2>
+      <p>🔹Luz Damaris ha sido una madre increíblemente comprometida, amorosa y protectora. Desde siempre ha llevado sobre sus hombros el bienestar del hogar, demostrando una fortaleza admirable. No solo ha estado ahí para criar con amor, sino también para sostener económicamente a su familia, sin excusas y sin quejarse.
+
+Ha sido una mamá que lo da todo. Aunque a veces pueda parecer un poco insistente o “cansona” —porque le gusta tener la razón o asegurarse de que todo esté bien—, eso no nace del capricho, sino del amor profundo que siente por su hijo. Esa insistencia, muchas veces, es la manera en que demuestra su preocupación, su deseo de que todo salga bien.
+
+Ha sido tan autosuficiente, que ha sabido cubrir no solo sus propios gastos, sino también los de su hijo y del hogar completo. Incluso en momentos difíciles, ha hecho todo lo posible por cumplir con los pequeños caprichos de Juan José, esos detalles que aunque sencillos, significan mucho. Luz Damaris es el tipo de mamá que está dispuesta a sacrificar lo suyo por la felicidad de los suyos, sin pensarlo dos veces.
+
+Una madre ejemplar, sin duda alguna.</p>
+    </div>
+
+    <!-- LEGADO -->
+    <div id="seccion-legado">
+      <h2>Su Legado</h2>
+    <p>🔹El legado de Luz Damaris no está escrito en libros ni grabado en estatuas, pero vive en cada persona a la que ha tocado con su ejemplo. Desde muy joven, comprendió el valor del esfuerzo. En su forma de vivir, nunca ha dudado en entregarse por completo a los demás. Así sea una actividad escolar, una emergencia familiar o simplemente alguien que necesita ser escuchado, ella siempre ha estado ahí, lista para dar más de sí, sin esperar nada a cambio.
+
+Esa entrega silenciosa ha marcado generaciones. Como madre, ha demostrado que el amor se construye en los pequeños actos diarios: en escuchar, en corregir, en acompañar. Como docente, ha sido el tipo de maestra que no solo enseña contenidos, sino también a creer en uno mismo. Y como mujer, ha sido ejemplo de fortaleza, de esas que se levantan aún cuando todo pesa, de las que lloran en silencio pero siguen adelante con una sonrisa.</p>
+
+      <h2>El esfuerzo como marca imborrable</h2>
+    <p>🔹Uno de los mayores aportes de Luz Damaris ha sido, sin lugar a dudas, su inquebrantable esfuerzo por los demás. Nunca se ha rendido ante las dificultades, y cuando alguien a su alrededor necesita apoyo, ella no duda en hacer todo lo posible por tender la mano. Su legado no está hecho de grandes discursos ni títulos rimbombantes, sino de acciones cotidianas llenas de amor, dedicación y sacrificio. Su esfuerzo no es egoísta, es un esfuerzo que se entrega a los otros sin esperar nada a cambio, lo cual la convierte en un ejemplo silencioso pero poderoso para quienes la rodean.
+
+En una sociedad donde a veces se piensa primero en uno mismo, Luz Damaris destaca por su capacidad de ponerse en los zapatos del otro. Ya sea como madre, como docente o como amiga, su presencia ha dejado huella en los corazones que ha tocado.</p>
+
+      <h2> Valores que permanecen</h2>
+      <p>🔹Aunque fue criada con una fuerte formación cristiana, Luz Damaris ha sabido adaptar esos principios a las realidades de la vida moderna. Ha enseñado a su hijo —y a todos quienes la conocen— que el amor propio es esencial: “Si no soy amado en una parte, es mejor retirarme”, ha dicho, dejando ver que su fe no está reñida con el respeto por uno mismo. No solo enseña a amar, sino también a soltar cuando es necesario. Esa sabiduría emocional, tan rara y valiosa, es parte de lo que más marca su legado.
+
+También ha inculcado valores como la responsabilidad, la honestidad y la empatía. Ha enseñado que ser fuerte no es no tener miedo, sino avanzar a pesar de él; que ser bondadoso no es dejarse pisotear, sino saber cuándo dar y cuándo alejarse.</p>
+
+      <h2> Una guía para toda la vida</h2>
+      <p>🔹Aunque no se haya mencionado una historia puntual, la vida entera de Luz Damaris es, por sí sola, una historia inspiradora. No hace falta un solo momento para definirla: cada día ha construido su legado paso a paso, con actos silenciosos, decisiones firmes y un corazón lleno de fe.
+
+Es por eso que, más allá de ser una madre ejemplar, Luz Damaris quiere ser recordada como una guía. Como una mujer que, incluso en medio de sus propias batallas, supo iluminar el camino de los demás. Su vida es un faro que inspira, un espejo donde muchos quisieran verse reflejados. No busca reconocimiento ni aplausos, pero ha sembrado tanto amor que inevitablemente quedará en la memoria y el corazón de quienes han tenido la fortuna de conocerla.
+
+</p>
+  
+    </div>
+<!-- Galería Horizontal -->
+<div id="seccion-galeria">
+  <div class="foto">
+    <img src="foto.jpg.jpg" alt="Foto 1" onclick="abrirImagen(this.src)">
+    <p>Mi mamá es</p>
+  </div>
+  <div class="foto">
+    <img src="foto1.jpg.jpg" alt="Foto 2" onclick="abrirImagen(this.src)">
+    <p>La mujer más</p>
+  </div>
+  <div class="foto">
+    <img src="foto2.jpg.jpg" alt="Foto 3" onclick="abrirImagen(this.src)">
+    <p>Fuerte del</p>
+  </div>
+  <div class="foto">
+    <img src="foto3.jpg.jpg" alt="Foto 4" onclick="abrirImagen(this.src)">
+    <p>Mundo pues ella</p>
+  </div>
+  <div class="foto">
+    <img src="foto4.jpg.jpg" alt="Foto 5" onclick="abrirImagen(this.src)">
+    <p>Es súper increíble y</p>
+  </div>
+  <div class="foto">
+    <img src="foto5.jpg.jpg" alt="Foto 6" onclick="abrirImagen(this.src)">
+    <p>Valiente</p>
+  </div>
+</div>
+
+<!-- Visor de imagen -->
+<div id="visor" onclick="cerrarImagen()">
+  <img id="imagenAmpliada" src="">
+</div>
+
+<style>
+  #seccion-galeria {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 20px;
+    background-image: url('huellas.png');
+    background-repeat: repeat;
+    background-size: 80px;
+    overflow-x: auto;
+    border-radius: 10px;
+  }
+
+  .foto {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.8);
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease;
+    flex: 0 0 auto;
+    width: 180px;
+    cursor: pointer;
+  }
+
+  .foto img {
+    width: 100%;
+    border-radius: 10px;
+    display: block;
+  }
+
+  .foto:hover {
+    transform: scale(1.05);
+  }
+
+  .foto p {
+    margin-top: 10px;
+    font-weight: bold;
+    color: #333;
+  }
+
+  /* Estilo del visor */
+  #visor {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.8);
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+  }
+
+  #visor img {
+    max-width: 90%;
+    max-height: 90%;
+    border-radius: 10px;
+  }
+</style>
+
+<script>
+  function abrirImagen(src) {
+    document.getElementById("imagenAmpliada").src = src;
+    document.getElementById("visor").style.display = "flex";
+  }
+
+  function cerrarImagen() {
+    document.getElementById("visor").style.display = "none";
+  }
+</script>
+
+
+  </div>
+
+
+
+
+</body>
+</html>
+
